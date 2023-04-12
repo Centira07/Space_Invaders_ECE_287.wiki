@@ -7,3 +7,9 @@ Winning Level 1: https://youtu.be/P74NX9Ml5dk
 Winning Level 2: https://youtu.be/Ml7mWONaJTE
 
 Losing the game by losing all lives: https://youtu.be/Na3sdwkwB9s
+## Special thanks to:
+FPGADude, for helping us understand how VGA works and how things are displayed using VGA. https://github.com/FPGADude/Digital-Design/tree/main/FPGA%20Projects/VGA%20Projects
+
+Mika Burmester, for his vga module. https://github.com/Mikaburrie/vga-template
+
+Nikkatsa7, for their space invaders clone, which was used as a model for the alien and spaceship modules. https://github.com/nikkatsa7/SpaceInvadersFpgaGame/blob/master/Space_Invaders.v
