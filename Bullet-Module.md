@@ -1,0 +1,1 @@
+The bullet.v module controls the position of both the alien and player bullets. Each alien gets its own bullet module in the top-level module, as does the player.
