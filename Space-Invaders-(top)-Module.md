@@ -1,0 +1,1 @@
+The space_invaders.v module is the top level module in the project. It handles the inputs from the buttons, all of the wires and registers that connect the other modules together, the game state FSM, and the RGB values for the display.
